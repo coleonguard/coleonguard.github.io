@@ -65,28 +65,28 @@ While these interests aren't directly tied to my core focus on robotics, they ce
     <h2>Artwork</h2>
     <!-- Two-column image grid with 75% scaled images -->
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center; justify-items: center;">
-      <img src="images/Art/3.png" alt="Art 1" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/4.png" alt="Art 2" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/13.png" alt="Art 3" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/11.png" alt="Art 4" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/2.png" alt="Art 5" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/22.png" alt="Art 6" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/7.png" alt="Art 7" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/8.png" alt="Art 8" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/9.png" alt="Art 9" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/10.png" alt="Art 10" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/1.png" alt="Art 11" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/12.png" alt="Art 12" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/6.png" alt="Art 13" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/14.png" alt="Art 14" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/15.png" alt="Art 15" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/16.png" alt="Art 16" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/17.png" alt="Art 17" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/18.png" alt="Art 18" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/19.png" alt="Art 19" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/20.png" alt="Art 20" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/21.png" alt="Art 21" loading="lazy" style="width: 75%; height: auto;">
-      <img src="images/Art/5.png" alt="Art 22" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/3.png" alt="Art 1" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/4.png" alt="Art 2" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/13.png" alt="Art 3" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/11.png" alt="Art 4" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/2.png" alt="Art 5" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/22.png" alt="Art 6" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/7.png" alt="Art 7" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/8.png" alt="Art 8" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/9.png" alt="Art 9" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/10.png" alt="Art 10" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/1.png" alt="Art 11" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/12.png" alt="Art 12" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/6.png" alt="Art 13" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/14.png" alt="Art 14" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/15.png" alt="Art 15" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/16.png" alt="Art 16" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/17.png" alt="Art 17" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/18.png" alt="Art 18" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/19.png" alt="Art 19" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/20.png" alt="Art 20" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/21.png" alt="Art 21" loading="lazy" style="width: 75%; height: auto;">
+      <img src="/otherprojects/images/Art/5.png" alt="Art 22" loading="lazy" style="width: 75%; height: auto;">
     </div>
   </div>
 </div>
@@ -102,7 +102,7 @@ While these interests aren't directly tied to my core focus on robotics, they ce
         <strong>Thesis</strong>: Of humans’ most influential evolutionary traits, we are hurt most by our need for other cultures and groups to be villainized in order to achieve coexistence. Our current conception of government as a centralized ruling body only enforces this as every government must appeal to its constituents in the short-term, thus exacerbating already present dispositions. However, along with the imminent development of human-level artificial intelligence, a different social structure emerges: a decentralized government. Increasing liberties, power of voice, accountability, efficiency, etc., of constituents and the state, the dissemination of the responsibilities of government has the potential to bring an end to the cycle of ideological tribalism in the future. Taking a philosophical, yet pragmatic approach, this book attempts to lay the foundations for how society must evolve in order to avoid the impending dystopia that humanity has created for itself and now faces.</p>
       </div>
       <div class="image-column">
-        <img src="images/cover.png" alt="body Render" loading="lazy">
+        <img src="/otherprojects/images/cover.png" alt="body Render" loading="lazy">
       </div>
     </div>
   </div>
@@ -116,10 +116,10 @@ While these interests aren't directly tied to my core focus on robotics, they ce
       <div class="text-column">
         <h3>Description</h3>
         <p>This paper explores how cognition emerges from the complexity inherent in biological and physical systems, examining theories that explain life’s resistance to entropy and its assembly through unique selection mechanisms. It builds on Schrödinger’s view of life as an entropy-fighting system and Assembly Theory’s focus on complexity arising from selection, asserting that real-world complexity results from the integration of both views through Phase Embeddings similar to transitions proposed by Kauffman.</p>
-        <p><a href="images/On_the_Emergence_of_Cognition_From_Complexity.pdf" target="_blank">Read it here</a>.</p>
+        <p><a href="/otherprojects/images/On_the_Emergence_of_Cognition_From_Complexity.pdf" target="_blank">Read it here</a>.</p>
       </div>
       <div class="image-column">
-        <img src="images/emergence.png" alt="Leather Script" loading="lazy">
+        <img src="/otherprojects/images/emergence.png" alt="Leather Script" loading="lazy">
       </div>
     </div>
   </div>
@@ -133,10 +133,10 @@ While these interests aren't directly tied to my core focus on robotics, they ce
       <div class="text-column">
         <h3>Abstract</h3>
         <p>As technology grows ever more integrated into our lives – shaping not only how we act but what we fundamentally want – humanity faces a critical juncture in preserving its most defining trait: the capacity for self-determined choice. Tracing this evolution from small-band egalitarianism through industrial mechanization and into today’s data-driven platforms, we see how once-simple tools have transformed into systems that direct and commodify our intentions for profit. Left unchecked, these processes threaten to lock in complete intention capture, overriding personal will and granting primacy to technological imperatives. Drawing on historical precedents of path dependence in social and technological evolution, this paper argues for a deontological moral and design principle – the Intentional Categorical Imperative – to ensure that every advance in automation and algorithmic influence expands rather than constrains human agency. By embedding this principle into institutional policy, legal frameworks, and technical design, we ensure technology remains a means of genuine human flourishing rather than a vehicle for our subjugation.</p>
-        <p><a href="images/The_Grand_Decoupling_of_Intention_and_Agency.pdf" target="_blank">Read it here</a>.</p>
+        <p><a href="/otherprojects/images/The_Grand_Decoupling_of_Intention_and_Agency.pdf" target="_blank">Read it here</a>.</p>
       </div>
       <div class="image-column">
-        <img src="images/coupling.png" alt="Leather Script" loading="lazy">
+        <img src="/otherprojects/images/coupling.png" alt="Leather Script" loading="lazy">
       </div>
     </div>
   </div>
@@ -147,38 +147,38 @@ While these interests aren't directly tied to my core focus on robotics, they ce
     <button class="close-btn" onclick="toggleModal('modal2.5')">&times;</button>
     <h2>Rocket Engine</h2>
     <div class="three-image-row">
-      <img src="images/motor3.png" alt="Image 1" loading="lazy">
-      <img src="images/motor1.png" alt="Image 2" loading="lazy">
-      <img src="images/motor2.png" alt="Image 3" loading="lazy">
+      <img src="/otherprojects/images/motor3.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/motor1.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/motor2.png" alt="Image 3" loading="lazy">
     </div>
     <h2>Chess Board</h2>
     <div class="medium-image-row">
-      <img src="images/chessrender1.png" alt="Image 1" loading="lazy">
-      <img src="images/chessrender2.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/chessrender1.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/chessrender2.png" alt="Image 2" loading="lazy">
     </div>
     <div class="three-image-row">
-      <img src="images/chesstiles1.png" alt="Image 1" loading="lazy">
-      <img src="images/chesstiles2.png" alt="Image 2" loading="lazy">
-      <img src="images/chessbase.png" alt="Image 3" loading="lazy">
+      <img src="/otherprojects/images/chesstiles1.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/chesstiles2.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/chessbase.png" alt="Image 3" loading="lazy">
     </div>
     <div class="medium-image-row">
-      <img src="images/chesscorner.png" alt="Image 1" loading="lazy">
-      <img src="images/chesswithdrawers.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/chesscorner.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/chesswithdrawers.png" alt="Image 2" loading="lazy">
     </div>
     <div class="three-image-row">
-      <img src="images/chessfinal1.png" alt="Image 1" loading="lazy">
-      <img src="images/chessfinal2.png" alt="Image 2" loading="lazy">
-      <img src="images/chessboard2.png" alt="Image 3" loading="lazy">
+      <img src="/otherprojects/images/chessfinal1.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/chessfinal2.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/chessboard2.png" alt="Image 3" loading="lazy">
     </div>
     <h2>Boxes, Mallet, etc.</h2>
     <div class="medium-image-row">
-      <img src="images/box2.png" alt="Image 1" loading="lazy">
-      <img src="images/box1.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/box2.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/box1.png" alt="Image 2" loading="lazy">
     </div>
     <div class="three-image-row">
-      <img src="images/mountains.png" alt="Image 1" loading="lazy">
-      <img src="images/stand.png" alt="Image 2" loading="lazy">
-      <img src="images/mallet.png" alt="Image 3" loading="lazy">
+      <img src="/otherprojects/images/mountains.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/stand.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/mallet.png" alt="Image 3" loading="lazy">
     </div>
   </div>
 </div>
@@ -189,12 +189,12 @@ While these interests aren't directly tied to my core focus on robotics, they ce
     <h2>Nature's Gifts</h2>
     <div class="two-column">
       <div class="text-column">
-        <p>I was curious about how nature itself grows epistemological constraints over our existence, so I wrote a poem about the most abstracted cases of these bonds. It's not an actual poem by structure, but that's the closest term I could call it. <a href="images/naturesgifts.pdf" target="_blank">Read it here</a>.</p>
+        <p>I was curious about how nature itself grows epistemological constraints over our existence, so I wrote a poem about the most abstracted cases of these bonds. It's not an actual poem by structure, but that's the closest term I could call it. <a href="/otherprojects/images/naturesgifts.pdf" target="_blank">Read it here</a>.</p>
         <h2>The Phaethon</h2>
-        <p>This is a mythic journey through humanity’s evolution from primitive survival to complex societies marked by cycles of power and collapse. Initially, humanity emerges from its primitive state, empowered by divine gifts, but soon descends into internal conflict, enslaving and subjugating one another. This conflict gives rise to a hierarchical structure, eventually culminating in the birth of a republic based on freedom and self-rule. As society advances technologically, ideological divides deepen; some embrace artificial intelligence for governance and social equality, while others resist, leading to intense societal rifts. The resulting "moral war" forces both factions to confront the consequences of their dependence on AI and the ethical implications of altering human consciousness. In the end, disillusioned and weary, humanity returns to a simpler, almost primal existence, setting the stage for the cycle of societal rise and fall to begin anew.<br><br> It was one of my first writings and I'm quite fond of it, although it's very roughly written. <a href="images/phaethon.pdf" target="_blank">Read it here</a>.</p>
+        <p>This is a mythic journey through humanity’s evolution from primitive survival to complex societies marked by cycles of power and collapse. Initially, humanity emerges from its primitive state, empowered by divine gifts, but soon descends into internal conflict, enslaving and subjugating one another. This conflict gives rise to a hierarchical structure, eventually culminating in the birth of a republic based on freedom and self-rule. As society advances technologically, ideological divides deepen; some embrace artificial intelligence for governance and social equality, while others resist, leading to intense societal rifts. The resulting "moral war" forces both factions to confront the consequences of their dependence on AI and the ethical implications of altering human consciousness. In the end, disillusioned and weary, humanity returns to a simpler, almost primal existence, setting the stage for the cycle of societal rise and fall to begin anew.<br><br> It was one of my first writings and I'm quite fond of it, although it's very roughly written. <a href="/otherprojects/images/phaethon.pdf" target="_blank">Read it here</a>.</p>
       </div>
       <div class="image-column">
-        <img src="images/naturesgifts.png" alt="Leather Script" loading="lazy">
+        <img src="/otherprojects/images/naturesgifts.png" alt="Leather Script" loading="lazy">
       </div>
     </div>
   </div>
@@ -205,32 +205,32 @@ While these interests aren't directly tied to my core focus on robotics, they ce
     <button class="close-btn" onclick="toggleModal('modal4')">&times;</button>
     <h2>Blender Projects</h2>
     <div class="three-image-row">
-      <img src="images/Initial.png" alt="Image 1" loading="lazy">
-      <img src="images/Half.png" alt="Image 2" loading="lazy">
-      <img src="images/Final.png" alt="Image 3" loading="lazy">
+      <img src="/otherprojects/images/Initial.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/Half.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/Final.png" alt="Image 3" loading="lazy">
     </div>
     <div class="centered-image">
-      <img src="images/LivingRoom.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/LivingRoom.png" alt="Image 2" loading="lazy">
     </div>
     <div class="medium-image-row">
-      <img src="images/LampPost.png" alt="Image 1" loading="lazy">
-      <img src="images/Portal.png" alt="Image 3" loading="lazy">
+      <img src="/otherprojects/images/LampPost.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/Portal.png" alt="Image 3" loading="lazy">
     </div>
     <h2>Furniture Designs</h2>
     <div class="three-image-row">
-      <img src="images/table1.png" alt="Image 1" loading="lazy">
-      <img src="images/table2.png" alt="Image 2" loading="lazy">
-      <img src="images/table3.png" alt="Image 3" loading="lazy">
+      <img src="/otherprojects/images/table1.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/table2.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/table3.png" alt="Image 3" loading="lazy">
     </div>
     <div class="three-image-row">
-      <img src="images/chair1.png" alt="Image 1" loading="lazy">
-      <img src="images/chair3.png" alt="Image 2" loading="lazy">
-      <img src="images/chair4.png" alt="Image 3" loading="lazy">
+      <img src="/otherprojects/images/chair1.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/chair3.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/chair4.png" alt="Image 3" loading="lazy">
     </div>
     <div class="three-image-row">
-      <img src="images/drawer7.png" alt="Image 1" loading="lazy">
-      <img src="images/drawer9.png" alt="Image 2" loading="lazy">
-      <img src="images/drawer10.png" alt="Image 3" loading="lazy">
+      <img src="/otherprojects/images/drawer7.png" alt="Image 1" loading="lazy">
+      <img src="/otherprojects/images/drawer9.png" alt="Image 2" loading="lazy">
+      <img src="/otherprojects/images/drawer10.png" alt="Image 3" loading="lazy">
     </div>
   </div>
 </div>

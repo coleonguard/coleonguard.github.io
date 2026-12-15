@@ -16,8 +16,8 @@ pnpm dev        # http://localhost:3000
 pnpm build
 ```
 
-- Career copy lives in `main/content/` (`chapters.ts`, `research.ts`, `profile.ts`). The résumé is the source of truth.
-- The particle scene is in `main/components/scene/`: `shapes.ts` defines the four forms, `engine.ts` runs the simulation and rendering outside React.
+- The homepage is served from `main/public/motion/index.html` via a root rewrite in `main/next.config.ts`. Edit its markup and `app.js` for the current copy. Run `node --test tests/motion/*.mjs` from `main/` to check the animations.
+- The previous Next.js particle scene is in `main/components/scene/`: `shapes.ts` defines the four forms, `engine.ts` runs the simulation and rendering outside React.
 - Search for `TODO(confirm)` before launch.
 
 ## Portfolio

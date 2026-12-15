@@ -74,14 +74,14 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
         <p>All self-rearranging robots currently are prohibitively large, move very slowly, and have horribly insufficient control systems. I want to solve all of these problems. I decided to use <em>edges</em> and <em>nodes</em>. Nodes have four electromagnets which can be controlled, and edges can rotate, extend, and flex, with magnetic terminals on each side. This enables self-rearrangement and unrestricted movement. The mechanical and electrical design allows for sub-cm length of edges and 10mm width in each node-edge subsystem.</p>
       </div>
       <div class="image-column">
-        <img src="images/hydra_render.png" alt="Hydra Render">
+        <img src="/makerprojects/images/hydra_render.png" alt="Hydra Render">
       </div>
     </div>
     <!-- Move "Some Challenges" section here -->
     <h3>Some Challenges</h3>
     <p>This project is ongoing, so not all of the challenges are known yet, but below are a few that caused me pain...</p>
     <ul>
-      <li><strong>Permanent Magnets</strong>: Since the batteries are self-contained within the nodes (and also communicate power via pogo pin contact points to the edges), we want to minimize power usage. Thus, we don't want energy draw when the electromagnets are in contact (i.e. <em>on</em>). So, instead of traditional electromagnets which are on when current is sent through them, I had to use permanent magnets which are off when current is sent through them. Unfortunately, these do not exist for purchase in the size I need, so I manufactured them. To do this, I designed and manufactured a spooling mechanism and computed the solenoid dimensions to generate a specific holding force of the magnet. This necessary holding force was computed through stochastic guarantees on the cumulative force of lattice structures that the overall system could generate. This garauntee is quite cool as there is feedback between torque profiles in the motor, the weight of the motors, and the peak carrying weight of the magnets and their own weight so it turns into an optimization problem! <a href="images/method_doc.pdf" target="_blank">Document Describing Method</a></li>
+      <li><strong>Permanent Magnets</strong>: Since the batteries are self-contained within the nodes (and also communicate power via pogo pin contact points to the edges), we want to minimize power usage. Thus, we don't want energy draw when the electromagnets are in contact (i.e. <em>on</em>). So, instead of traditional electromagnets which are on when current is sent through them, I had to use permanent magnets which are off when current is sent through them. Unfortunately, these do not exist for purchase in the size I need, so I manufactured them. To do this, I designed and manufactured a spooling mechanism and computed the solenoid dimensions to generate a specific holding force of the magnet. This necessary holding force was computed through stochastic guarantees on the cumulative force of lattice structures that the overall system could generate. This garauntee is quite cool as there is feedback between torque profiles in the motor, the weight of the motors, and the peak carrying weight of the magnets and their own weight so it turns into an optimization problem! <a href="/makerprojects/images/method_doc.pdf" target="_blank">Document Describing Method</a></li>
       <li><strong>Position Control of Motors</strong>: The motors used are micro-DC motors which cost about $1 each with custom planetary gearboxes (for the motor responsible for rotation) and wormgear drives (for the motor responsible for extension/flexion) and unfortunately are too small to have any encoder setup that I could simply buy. As such, I had to use coin encoders (which only have an accuracy of 180 degrees) and embed them into the back-shaft inside the micro-DC motor. To do this, I had to reconstruct the shell of the motor, which required me to bend zinc sheets very precisely and mount the encoders as part of the body of the motor.</li>
       <li><strong>Parallelized Simulation</strong>: Previous attempts at large-scale self-reassembling robots generally used search algorithms and basic movement primitive structures. But, based on work at the AMBER Lab, I was curious about how we could reduce the high-dimensional decision space of this control system (since it has massive state spaces) using reinforcement learning (RL). I thus set up IsaacSim in a Dockerized container and hosted it on a virtual GPU (since I cannot afford the multi-thousand dollar price tag to buy one). I wrote custom physics for the attachment and reorganization of nodes and edges. I'm currently experimenting with different hierarchically stacked RL-based controllers.</li>
     </ul>
@@ -102,7 +102,7 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
         <p>Similarly, shoulder abduction (generally controlled by the supraspinatus and lateral middle deltoid muscles) is controlled by linear rails themselves actuated by in-line motors attached to the spine via universal joints, allowing for a full range of motion.</p>
       </div>
       <div class="image-column">
-        <img src="images/human.PNG" alt="Icarus Render">
+        <img src="/makerprojects/images/human.PNG" alt="Icarus Render">
       </div>
     </div>
     <!-- Optimizations section in single column -->
@@ -114,14 +114,14 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
     <p>Due to budget constraints, I was only able to manufacture the hip-down parts. Below, I showcase one of the legs and the knee joint. All of the parts were manufactured from aluminum (a fastener for the ankle was steel due to shearing concerns) using a 5-axis CNC for 3D parts and a waterjet for the 2D parts.</p>
     <!-- Third set of side-by-side images -->
     <div class="small-image-row">
-      <img src="images/gearbox.png" alt="Gearbox">
-      <img src="images/leg.png" alt="Leg">
+      <img src="/makerprojects/images/gearbox.png" alt="Gearbox">
+      <img src="/makerprojects/images/leg.png" alt="Leg">
     </div>
     <!-- Stress-Test section -->
     <h3>Stress-Test</h3>
     <p>After simulating necessary joint torque values, I evaluated how well the manufactured joints matched. Compared to simulated values, the resulting torque profiles were nearly identical. Below is an interesting comparison to humanoid joint profiles, which the robotic joints universally outperformed.</p>
     <!-- Single full-width image -->
-    <img src="images/stress_test.png" alt="Icarus Robot Close-up" class="centered-image">
+    <img src="/makerprojects/images/stress_test.png" alt="Icarus Robot Close-up" class="centered-image">
   </div>
 </div>
 
@@ -131,8 +131,8 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
     <button class="close-btn" onclick="toggleModal('modal2')">&times;</button>
     <h2>FINGIE: 27 DoF Robotic Hand</h2>
     <div class="medium-image-row">
-        <img src="images/fingie1.png" alt="view1">
-        <img src="images/fingie2.png" alt="view2">
+        <img src="/makerprojects/images/fingie1.png" alt="view1">
+        <img src="/makerprojects/images/fingie2.png" alt="view2">
     </div>
     <h3>Description</h3>
     <p>The goal of this project was to use creative manufacturing techniques and materials to biomechanically simulate anthropomorphic hand movements. Almost all prosthetics/robotic hands on the market are maximum of 10-13 DoF, this project aims to capture the full 27 DoF present in normal human hands.</p>
@@ -143,7 +143,7 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
       <li><strong>Abduction & Adduction of Phlanges</strong>: If I were to return to this project, I would custom manufacture gear boxes to fit inside of the palm and between the metacarpals to do much of the hand's actuation, but I did this project when I was less confident in my mechanical engineering, so I decided instead to deal with non-tendon-actuated movement by simply carving out an area in the phalanges in the fingers and inserting a micro-servo motor which then locks its arm via jointed bolt to the end of the metacarpals, and thus achieves direct drive of the abduction/adduction motion.</li>
     </ul>
     <h3>Where This Ended Up</h3>
-    All of this project was manufactured back when was working on it, but it ended up failing because of the very low fidelity of control that I could exert on each joint. This was a combination of how I used tendons and flexible ligament structures in the design. I have given some thought to how I would redo this if I were to give it another go. Some thoughts are in this <a href="images/design_doc.pdf" target="_blank">design document</a>.
+    All of this project was manufactured back when was working on it, but it ended up failing because of the very low fidelity of control that I could exert on each joint. This was a combination of how I used tendons and flexible ligament structures in the design. I have given some thought to how I would redo this if I were to give it another go. Some thoughts are in this <a href="/makerprojects/images/design_doc.pdf" target="_blank">design document</a>.
   </div>
 </div>
 
@@ -163,18 +163,18 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
         </ul>
       </div>
       <div class="image-column">
-        <img src="images/bodies1.png" alt="body Render">
+        <img src="/makerprojects/images/bodies1.png" alt="body Render">
       </div>
     </div>
     <h3>Modular Joint Design</h3>
     <div class="small-image-row">
-        <img src="images/joint1.png" alt="view1">
-        <img src="images/joint2.png" alt="view2">
+        <img src="/makerprojects/images/joint1.png" alt="view1">
+        <img src="/makerprojects/images/joint2.png" alt="view2">
     </div>
     <h3>Generalized End Effector Design</h3>
     <div class="small-image-row">
-        <img src="images/endeffector1.png" alt="view1">
-        <img src="images/endeffector2.png" alt="view2">
+        <img src="/makerprojects/images/endeffector1.png" alt="view1">
+        <img src="/makerprojects/images/endeffector2.png" alt="view2">
     </div>
   </div>
 </div>
@@ -188,7 +188,7 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
         <p>Completed in 2023. Description Coming Soon!</p>
       </div>
       <div class="image-column">
-        <img src="images/tool.png" alt="Multitool">
+        <img src="/makerprojects/images/tool.png" alt="Multitool">
       </div>
     </div>
   </div>
@@ -198,7 +198,6 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
   <div class="modal-content">
     <button class="close-btn" onclick="toggleModal('modal4')">&times;</button>
     <h2>Axis: Autonomous Inverted Double Pendulum</h2>
-    <img src="/assets/images/project4-large.jpg" alt="Axis Pendulum">
     <p>Completed in 2021. Description Coming Soon!</p>
   </div>
 </div>
@@ -212,7 +211,7 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
         <p>Completed in 2021. Description Coming Soon!</p>
       </div>
       <div class="image-column">
-        <img src="images/falcon.png" alt="Falcon Model">
+        <img src="/makerprojects/images/falcon.png" alt="Falcon Model">
       </div>
     </div>    
   </div>
@@ -224,15 +223,15 @@ Special thanks to the [Invention Studio at Georgia Tech](https://inventionstudio
     <h2>Apogex: High Altitude Rockoon</h2>
     <p>Completed in 2020. Description Coming Soon!</p>
     <div class="centered-image">
-        <img src="images/rocket.png" alt="view1">
+        <img src="/makerprojects/images/rocket.png" alt="view1">
     </div>
     <div class="small-image-row">
-        <img src="images/launch.png" alt="view1">
-        <img src="images/dog.png" alt="view2">
+        <img src="/makerprojects/images/launch.png" alt="view1">
+        <img src="/makerprojects/images/dog.png" alt="view2">
     </div>
     <div class="small-image-row">
-        <img src="images/electronics.png" alt="view1">
-        <img src="images/closeup.png" alt="view2">
+        <img src="/makerprojects/images/electronics.png" alt="view1">
+        <img src="/makerprojects/images/closeup.png" alt="view2">
     </div>
   </div>
 </div>
