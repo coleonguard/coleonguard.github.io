@@ -34,8 +34,10 @@ h1{font-size:clamp(5.7rem,min(9.32vw,15.3svh),12rem);line-height:.917;letter-spa
 .primary{justify-content:center;width:max-content;min-width:calc(77px + 5.91em);white-space:nowrap;height:50px;border-radius:30px;padding:0 23px;gap:12px;font-size:.975rem;font-weight:505;letter-spacing:-.026em;background:#f7f7f5;color:#08090a;transition:box-shadow .3s,transform .3s var(--ease)}
 .primary:hover{transform:translateY(-2px);box-shadow:0 4px 30px #ffffff2f}
 .primary:active{transform:scale(.975)}
-.primary .ico{transition:transform .45s var(--ease)}
-.primary:hover .ico{transform:rotate(90deg)}
+#explore .grid :is(g,path){transition:opacity .2s,transform .32s var(--ease)}
+#explore .grid path{opacity:0;transform:translateY(-5px)}
+#explore:is(:hover,:focus-visible) .grid g{opacity:0;transform:translateY(5px)}
+#explore:is(:hover,:focus-visible) .grid path{opacity:1;transform:none}
 .scene{position:absolute;top:0;bottom:0;right:calc(-1 * var(--pad));width:61vw;user-select:none;-webkit-user-select:none}
 #sky,#model,#matter,#optics{position:absolute;pointer-events:none}
 #sky{inset:-22% -8% -8% -66%;height:130%;width:174%;z-index:-2}
@@ -430,6 +432,24 @@ button.redaction:hover,button.redaction:focus-visible{opacity:.67}
 }
 @media(prefers-reduced-motion:reduce){
   .stamp{animation:none!important}
+}
+
+/* A half-width highlight crosses each rule in 430ms, in reading order. */
+@media(prefers-reduced-motion:no-preference){
+  .hint .choice{--delay:0ms;
+    background:linear-gradient(90deg,transparent,#c8a06a66 37%,#edcb91bd, #c8a06a66 63%,transparent)
+      -100% 0 / 50% 1px no-repeat border-box;
+    animation:hintSweep 645ms linear var(--delay) both;
+  }
+  .hint .choice:nth-child(2){--delay:430ms}
+  .hint .choice:nth-child(3){--delay:860ms}
+  .hint .choice:nth-child(4){--delay:1290ms}
+  .hint .emblem{animation:hintLift 780ms ease-in-out var(--delay) backwards}
+}
+@keyframes hintSweep{to{background-position:200% 0}}
+@keyframes hintLift{
+  0%,100%{transform:translateY(0);opacity:.82}
+  42%{transform:translateY(-3.5px);opacity:1}
 }
 
 /* Chapter timeline. Logo sizes are optical, dates share a baseline. */

@@ -125,6 +125,30 @@ function route(){
 }
 window.addEventListener('popstate',route);
 route();
+
+// Demonstrate the controls once on a fresh overview. Never select a project.
+if(studio.opening<1){
+  const rail=$('.rail');
+  const controller=new AbortController();
+  const options={signal:controller.signal};
+  function dismiss(){
+    rail.classList.remove('hint');
+    controller.abort();
+  }
+  studio.el.addEventListener('globeformed',()=>{
+    if(active!==null||reduced.matches||document.hidden)return dismiss();
+    rail.classList.add('hint');
+    rail.addEventListener('animationend',e=>{
+      if(e.animationName==='hintLift'&&choices.at(-1).contains(e.target))dismiss();
+    },options);
+  },options);
+  for(const type of ['pointerdown','focusin','keydown'])document.addEventListener(type,dismiss,options);
+  rail.addEventListener('pointermove',dismiss,options);
+  window.addEventListener('scroll',dismiss,{...options,passive:true});
+  window.addEventListener('popstate',dismiss,options);
+  document.addEventListener('visibilitychange',dismiss,options);
+  reduced.addEventListener('change',dismiss,options);
+}
 $('.more').onclick=()=>{
   const all=$('#papers').classList.toggle('all');
   $('.more').setAttribute('aria-expanded',String(all));

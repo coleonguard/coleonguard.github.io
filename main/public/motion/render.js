@@ -439,6 +439,7 @@ export class Studio{
     if(this.opening<1){
       this.opening=min(1,this.opening+dt/.84);
       formGlobe(out,F,this.opening);
+      if(this.opening===1)this.el.dispatchEvent(new Event('globeformed'));
     }
     if(this.mix<1){
       const u=this.mix;
