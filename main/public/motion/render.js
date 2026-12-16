@@ -41,6 +41,26 @@ function project(P,id,M,out){
     out[k]=X;out[k+1]=Y;out[k+2]=Z;out[k+3]=bri;
   }
 }
+// Sample the same projection as the first live frame for the inline preview.
+export function openingPoints(count){
+  const out=new Float32Array(count*4);
+  project(buildForm[0](count)(0),0,orient(view(0,0)),out);
+  return out;
+}
+
+// Ease in from a shallow drift around the actual tracks. The seed changes
+// the arrival time slightly, so the continents resolve grain by grain.
+export function formGlobe(out,spray,progress){
+  if(progress>=1)return;
+  for(let k=0;k<out.length;k+=4){
+    const u=smooth((progress-.18*spray[k+2])/.82);
+    const drift=(1-u)**2;
+    const x=out[k],y=out[k+1];
+    out[k]+=drift*(.112*spray[k]+.075*y);
+    out[k+1]+=drift*(.112*spray[k+1]-.075*x);
+    out[k+3]*=u;
+  }
+}
 // Bypass per-point Canvas API calls. Splat sub-pixel samples into an
 // additive intensity buffer and tone-map with a filmic shoulder.
 class Grain {
@@ -326,6 +346,7 @@ export class Studio{
     this.orbitAccent=0;this.orbitTarget=0;
     
     this.paused=reduced;this.reduce=reduced;
+    this.opening=reduced||!['','#home'].includes(location.hash)?1:0;
     this.last=0;this.visible=true;this.dirty=true;
     this.sculpt=shape(this.id,this.n);
     this.resize();
@@ -336,7 +357,9 @@ export class Studio{
     const resume=()=>this.setVisible(this.visible);
     document.addEventListener('visibilitychange',resume);
     window.addEventListener('pageshow',resume);
-    this.update(0);this.request();
+    this.update(0);
+    this.el.parentElement.classList.add('rendered');
+    this.request();
     signature(document.getElementById('signature'));
 
   }
@@ -344,15 +367,14 @@ export class Studio{
     const w=this.el.clientWidth,h=this.el.clientHeight;
     const mobile=w<=820&&window.innerWidth<=820;
     let d=min(devicePixelRatio||1,2);
-    this.w=w;this.h=h;
+    if(this.w===w&&this.h===h&&this.dpr===d)return;
+    this.w=w;this.h=h;this.dpr=d;
     this.ctx=setCanvas(this.optics,w,h,max(1.3,d));
     this.x=w*.5;this.y=h*.49;
     this.r=min(w*.301,h*.365);
     const size=round(this.r*3.385);
     this.res=min(mobile?2.1:1.85,max(mobile?1.85:1.45,d),1250/size);
     this.grain.resize(round(size*this.res));
-    const style=this.grain.canvas.style;
-    style.width=style.height=size+'px';style.left=this.x-size/2+'px';style.top=this.y-size/2+'px';
     sky(document.getElementById('sky'),d);
     this.atmo=document.createElement('canvas');
     const r=this.r*1.27;
@@ -361,10 +383,15 @@ export class Studio{
     this.dirty=true;this.request();
   }
   setReduced(value){
+    if(value)this.opening=1;
     this.reduce=this.paused=value;
     this.dirty=true;this.request();
   }
   set(id,instant=false,starshield=false){
+    if(id!==0&&this.opening<1){
+      this.opening=1;
+      this.el.parentElement.classList.add('interacted');
+    }
     // Home and SpaceX share one rotating model. Only transition the trails.
     if(id===0){
       this.orbitTarget=starshield?1:0;
@@ -409,6 +436,10 @@ export class Studio{
     const out=this.frame,src=this.src,F=this.spray;
     project(P,this.id,M,out);
     this.mix=fast||this.mix===1?1:min(1,(performance.now()-this.started)/920);
+    if(this.opening<1){
+      this.opening=min(1,this.opening+dt/.84);
+      formGlobe(out,F,this.opening);
+    }
     if(this.mix<1){
       const u=this.mix;
       for(let k=0;k<out.length;k+=4){
@@ -425,11 +456,12 @@ export class Studio{
     ctx.save();ctx.translate(this.x,this.y);
     const globeOpacity=this.id===0?smooth((this.mix-.52)*2.1):this.from===0?1-smooth(this.mix*2.7):0;
     if(globeOpacity>0){
-      ctx.globalAlpha=globeOpacity;
+      ctx.globalAlpha=globeOpacity*smooth(this.opening*1.65);
       ctx.drawImage(this.atmo,-r*1.27,-r*1.27,r*2.54,r*2.54);
 
       const step=fast?1:dt*2.2;
       this.orbitAccent+=clamp(this.orbitTarget-this.orbitAccent,-step,step);
+      ctx.globalAlpha=globeOpacity*smooth((this.opening-.22)/.78);
       if(ctx.globalAlpha>.005)trails(ctx,r,t,0,0,false,smooth(this.orbitAccent));
     }
     ctx.globalAlpha=1;
